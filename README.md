@@ -44,5 +44,6 @@ E-Commerce Sales Dataset containing:
 * Enabled users to explore business performance through interactive dashboard elements.
 
 6. Screenshots / Demos
-Show what the dashboard looks like. Example: https://github.com/ifra08/Ecommerce_Sales_Dashboard/blob/main/Screenshot_Ecommerce_Sales.png
+Show what the dashboard looks like.
+Example: https://github.com/ifra08/Ecommerce_Sales_Dashboard/blob/main/Screenshot_Ecommerce_Sales.png
 
