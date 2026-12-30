@@ -42,3 +42,7 @@ E-Commerce Sales Dataset containing:
 * Implemented interactive filters and slicers for quarterly analysis.
 * Used multiple visualizations, including bar charts, donut charts, and column charts.
 * Enabled users to explore business performance through interactive dashboard elements.
+
+6. Screenshots / Demos
+Show what the dashboard looks like. Example:
+
